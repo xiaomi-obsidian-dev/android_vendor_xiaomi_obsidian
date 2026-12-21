@@ -29087,7 +29087,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink.so",
             ],
             shared_libs: [
-                "libaudioclient_shim",
+                "libshim_sink",
                 "libbinder",
                 "libcutils",
                 "libgui",
