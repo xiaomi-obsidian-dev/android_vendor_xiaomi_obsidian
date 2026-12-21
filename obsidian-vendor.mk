@@ -17,7 +17,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/obsidian/proprietary/odm/etc/sensors/lightSensorConfigSevPanel.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/lightSensorConfigSevPanel.json \
     vendor/xiaomi/obsidian/proprietary/odm/etc/sensors/lightSensorConfigSixPanel.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/lightSensorConfigSixPanel.json \
     vendor/xiaomi/obsidian/proprietary/odm/etc/sensors/lightSensorConfigThiPanel.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/lightSensorConfigThiPanel.json \
-    vendor/xiaomi/obsidian/proprietary/product/etc/displayconfig/display_id_4627039422300187648.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4627039422300187648.xml \
     vendor/xiaomi/obsidian/proprietary/product/etc/displayconfig/thermal_brightness_control.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/thermal_brightness_control.xml \
     vendor/xiaomi/obsidian/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/xiaomi/obsidian/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
