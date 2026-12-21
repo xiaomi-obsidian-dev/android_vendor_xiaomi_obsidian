@@ -572,7 +572,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/mtk_gnss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_gnss.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/mtk_lbs_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_lbs_service.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/mtk_storageproxyd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_storageproxyd.rc \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/init/mtkpower_applist-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkpower_applist-mtk-default.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/muxreport.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/muxreport.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
@@ -583,8 +582,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/thermal-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal-mediatek.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/touch_boost.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/touch_boost.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/v3avpud-64b.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud-64b.rc \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/init/vendor.xiaomi.hardware.micharge-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.micharge-service.rc \
@@ -637,9 +634,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/mtk_vext_info:$(TARGET_COPY_OUT_VENDOR)/etc/mtk_vext_info \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/nfcee_access.xml:$(TARGET_COPY_OUT_VENDOR)/etc/nfcee_access.xml \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/partition_permission.sh:$(TARGET_COPY_OUT_VENDOR)/etc/partition_permission.sh \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/power_app_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_app_cfg.xml \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/powercontable.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powercontable.xml \
-    vendor/xiaomi/obsidian/proprietary/vendor/etc/powerscntbl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerscntbl.xml \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/xiaomi/obsidian/proprietary/vendor/etc/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
@@ -1483,7 +1477,6 @@ PRODUCT_PACKAGES += \
     VP9SecureVdecCA \
     android.hardware.audio.core-impl-mediatek \
     android.hardware.bluetooth.audio-impl-mediatek \
-    android.hardware.power-service-mediatek \
     com.xiaomi.plugin.capbokeh \
     com.xiaomi.plugin.ldc \
     com.xiaomi.plugin.memcpy \
@@ -1518,7 +1511,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.uieventservice_aidl@1.0-impl \
     vendor.mediatek.hardware.gnss-impl \
     vendor.mediatek.hardware.gnss.batching-impl \
-    vendor.mediatek.hardware.mtkpower-aidl-impl \
     vendor.mediatek.hardware.videotelephony-impl \
     lib3a.ae.pipe \
     libAVCSecureVencCA \
@@ -1795,7 +1787,6 @@ PRODUCT_PACKAGES += \
     libMiDispDevManager \
     libMiPhotoFilter \
     libSQLiteModule_VER_ALL \
-    lib_power_applist \
     libaaa_flickerutil \
     libaachaptics \
     libaal_cust \
@@ -1969,8 +1960,6 @@ PRODUCT_PACKAGES += \
     libnputils \
     libnwk_opt_halwrap_vendor \
     libpaperMode \
-    libpower_timer \
-    libpowerhal \
     libpqcustutils \
     libpqframework \
     libpqxmlflagparser \
@@ -2238,7 +2227,6 @@ PRODUCT_PACKAGES += \
     tms-cos-dl-ree \
     tms-utils \
     vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk \
-    vendor.mediatek.framework.mtksf_ext-V7-ndk \
     vendor.mediatek.hardware.apmonitor-V1-ndk \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.bluetooth.audio-V1-ndk-mtk \
@@ -2267,9 +2255,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mdmonitor-V1-ndk \
     vendor.mediatek.hardware.mmlpq-V3-ndk \
     vendor.mediatek.hardware.mtklight-V1-ndk \
-    vendor.mediatek.hardware.mtkpower-V2-ndk-mtk \
-    vendor.mediatek.hardware.mtkpower-V3-ndk \
-    vendor.mediatek.hardware.mtkpower_applist-V3-ndk \
     vendor.mediatek.hardware.mtkradioex.assist-V2-ndk \
     vendor.mediatek.hardware.mtkradioex.assist-V4-ndk \
     vendor.mediatek.hardware.mtkradioex.atci-V1-ndk \
@@ -2368,9 +2353,7 @@ PRODUCT_PACKAGES += \
     mapper.mediatek.xml \
     mtk_lbs_service.xml \
     mtkgnss-batching.xml \
-    mtkpower_applist-mtk-default.xml \
     nfc-service-tms.xml \
-    power-mediatek.xml \
     thermal-mediatek.xml \
     vendor.xiaomi.hardware.micharge.xml \
     vendor.xiaomi.hardware.vibratorfeature.service.xml \
@@ -2403,8 +2386,6 @@ PRODUCT_PACKAGES += \
     mtkfusionrild \
     vendor.dolby.dms.service \
     vendor.mediatek.hardware.gnss-service \
-    vendor.mediatek.hardware.mtkpower-service.mediatek \
-    vendor.mediatek.hardware.mtkpower_applist-service.mediatek \
     vendor.mediatek.hardware.nvram-service \
     vendor.mediatek.hardware.pq_aidl-service \
     vendor.xiaomi.hardware.micharge-service \
