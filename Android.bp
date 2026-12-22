@@ -15815,6 +15815,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmialgoengine2.so",
             ],
             shared_libs: [
+                "libshim_mialgo",
                 "liblog",
                 "libutils",
                 "libcutils",
