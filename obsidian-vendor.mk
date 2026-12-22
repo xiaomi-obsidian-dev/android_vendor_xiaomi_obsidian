@@ -1495,6 +1495,7 @@ PRODUCT_PACKAGES += \
     audio.primary.mediatek \
     consumerir.common \
     displayfeature.default \
+    gps.default \
     hwcomposer.mtk_common \
     libgf_hal \
     android.hardware.camera.provider@2.6-impl-mediatek \
@@ -1502,6 +1503,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.ccap@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
     vendor.mediatek.hardware.pq_aidl-impl \
+    mtkgeofence.default \
     sensors.mt6789 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.audio-impl \
